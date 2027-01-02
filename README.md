@@ -22,6 +22,23 @@ Computer Science undergraduate at Ivane Javakhishvili Tbilisi State University (
 
 ZTIV originated from my individual research presented at the Caucasus University Cybersecurity Conference in December 2026. Its evaluation uses synthetic, fixed-policy workloads and is not a claim of universal prompt-injection protection or production readiness.
 
+## Open source contributions
+
+Selected merged pull requests in security and developer tooling.
+
+| Project | Change |
+| --- | --- |
+| [WAF-AbuseIPDB #87](https://github.com/martinfrancois/WAF-AbuseIPDB/pull/87) | Kept report details out of URLs and connection errors. |
+| [agentwall #21](https://github.com/kim40404/agentwall/pull/21) | Added Azure Storage, Databricks and Cloudflare credential detection to both guards. |
+| [slim-ctx #100](https://github.com/GreatJack12/slim-ctx/pull/100) | Redacted credentials before compression and history storage. |
+| [netblock-validator #32](https://github.com/Kswami3/netblock-validator/pull/32) | Applied custom protected-host rules in the GitHub Action. |
+| [muster #24](https://github.com/Prabodh-dev/muster/pull/24) | Restricted new logs and log directories to their owner. |
+| [traceml #793](https://github.com/traceopt-ai/traceml/pull/793) | Added a recovery hint when the SDK cannot reach the aggregator. |
+
+[All merged contributions to other projects](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3AMRamiko+-user%3AMRamiko)
+
+**Research discussion** · I shared [ZTIV test vectors](https://github.com/microsoft/agent-governance-toolkit/issues/4791#issuecomment-8286019159) in Microsoft’s Agent Governance Toolkit RFC #4791. The [RFC author highlighted the retry case](https://github.com/microsoft/agent-governance-toolkit/issues/4791#issuecomment-8286754899), where a blocked action keeps its approval until its prerequisites succeed.
+
 ## Collaborative projects
 
 Co-designed concepts, security features and system behavior through AI-assisted team prototyping during hackathons.
